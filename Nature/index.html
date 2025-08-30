@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" type="image/x-icon" href="band_logo.png">
+  <title>Nature's Touch</title>
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+      * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+      font-family: "Poppins", sans-serif;
+    }
+    html,body{
+      overflow-x: hidden;
+    }
+
+    .backg {
+      background-color: rgba(2, 2, 2, 0.8);
+    }
+
+    .pseudoclass:first-letter {
+      color: #F84565;
+      font-size: 1.3rem;
+    }
+
+    .nav-link {
+      color: white !important;
+    }
+
+    .nav-link:hover {
+      color: #F84565 !important; 
+    }
+
+    .banner-section {
+      position: relative;
+    }
+
+    .banner-content {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 100%;
+    }
+
+    .info-box {
+      background-color: rgba(255, 255, 255, 0.85);
+      color: black;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease, background-color 0.3s ease;
+    }
+
+    .info-box:hover {
+      background-color: white;
+      transform: scale(1.05);
+    }
+
+    /* 🔥 Custom bigger gap (more than g-5) */
+    .big-gap {
+      --bs-gutter-x: 8rem; /* horizontal gap */
+    }
+
+    /* ✅ Responsive Fixes */
+    @media (max-width: 768px) {
+      .big-gap {
+        --bs-gutter-x: 1.5rem; /* reset smaller gap */
+      }
+      .banner-content {
+        position: static; /* remove absolute positioning */
+        transform: none;
+        margin-top: -30px;
+      }
+      .info-box {
+        margin-bottom: 20px;
+      }
+    }
+
+    @media (max-width: 576px) {
+      .banner-content {
+        margin-top: 10px;
+        padding: 10px;
+      }
+      .info-box {
+        padding: 15px;
+        font-size: 0.9rem;
+      }
+      .info-box h4 {
+        font-size: 1.1rem;
+      }
+    }
+
+  </style>
+</head>
+
+<body class="bg-dark">
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow-sm backg">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
+        <img src="band_logo.png" alt="Logo" style="width:50px; height:auto;" class="me-2">
+        <span class="pseudoclass">Nature'sTouch</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav text-center">
+          <li class="nav-item"><a class="nav-link fw-bold" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link fw-bold" href="#">About</a></li>
+          <li class="nav-item"><a class="nav-link fw-bold" href="#">Nature</a></li>
+          <li class="nav-item"><a class="nav-link fw-bold" href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- End Navbar -->
+
+  <!-- Banner -->
+  <div class="banner-section">
+    <img src="A2.jpg" class="img-fluid w-100" alt="Banner">
+    <div class="container banner-content">
+      <!-- using big-gap for more than g-5 -->
+      <div class="row big-gap align-items-stretch">
+        <div class="col-lg-4 col-md-6 col-sm-12 d-flex">
+          <div class="info-box flex-fill">
+            <i class="fa-solid fa-leaf fs-2"></i>
+            <h4 class="fw-bold mt-2">Save Tree</h4>
+            <p class="fs-6">Trees are the lifeline of our planet. They give us clean air, shade, food, and shelter, while protecting the environment by reducing pollution and maintaining the balance of nature. Saving trees means saving biodiversity, conserving water, and ensuring a healthier future for the next generations.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 col-sm-12 d-flex">
+          <div class="info-box flex-fill">
+            <i class="fa-solid fa-temperature-high fs-2"></i>
+            <h4 class="fw-bold mt-2">Save Nature</h4>
+            <p class="fs-6">Nature is the foundation of life, providing us with air, water, food, and countless resources. Protecting nature means preserving forests, rivers, wildlife, and the balance of our ecosystem. By saving nature, we ensure a healthy and sustainable world for ourselves and future generations.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 col-sm-12 d-flex">
+          <div class="info-box flex-fill">
+            <i class="fa-solid fa-child-reaching fs-2"></i>
+            <h4 class="fw-bold mt-2">Save Future</h4>
+            <p class="fs-6">To save the future, we must protect nature and use resources wisely. Reducing pollution, planting trees, and conserving water will ensure balance. Sustainable choices today create a healthier world tomorrow. Together, we can preserve life, safeguard biodiversity, and build hope for generations ahead.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- End Banner -->
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white pt-4">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6">
+          <h5 class="pseudoclass fw-bold">Nature's Touch</h5>
+          <p class="mb-0 fs-6">
+            Nature’s Touch reminds us of the bond between humans and the environment. 
+            It is the gentle breeze, the shade of trees, the flowing rivers, and the 
+            songs of birds that bring peace to our lives. Protecting this touch of nature 
+            means protecting the beauty and balance of our planet for generations to come.
+          </p>
+        </div>
+        <div class="col-md-6 d-flex justify-content-evenly">
+          <div>
+            <h5 class="fw-bold text-secondary">Details</h5>
+            <ul class="list-unstyled">
+              <li><a href="#" class="text-white text-decoration-none">Home</a></li>
+              <li><a href="#" class="text-white text-decoration-none">About us</a></li>
+              <li><a href="#" class="text-white text-decoration-none">Contact us</a></li>
+              <li><a href="#" class="text-white text-decoration-none">Privacy Policy</a></li>
+            </ul>
+          </div>
+          <div>
+            <h5 class="fw-bold text-secondary">Get in touch</h5>
+            <p class="mb-1">+91 8609202837</p>
+            <p class="mb-0">contact@example.com</p>
+          </div>
+        </div>
+      </div>
+      <hr class="border-secondary mt-4">
+      <p class="text-center mb-3 text-secondary">
+        © Copyright 2025 | All rights reserved.<br>
+        Created By <span class="fw-bold" style="color: #F84565;">Sujoy Manna</span>
+      </p>
+    </div>
+  </footer>
+  <!-- End Footer -->
+
+  <!-- Bootstrap JS -->
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
